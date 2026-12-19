@@ -43,3 +43,9 @@ The repository includes testbenches for the ALU, ALU control, instruction memory
 
 
 ![ISA taken from Digital Design and Computer Architecture by Sarah L Harris, David Money Harris](image.png)
+
+## Architecture
+
+The CPU uses a single-cycle datapath based on the diagram below. Its overall structure follows the reference design, with changes to control signals and the logic for branches and jumps.
+
+![CPU datapath](image-1.png)
