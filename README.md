@@ -49,3 +49,13 @@ The repository includes testbenches for the ALU, ALU control, instruction memory
 The CPU uses a single-cycle datapath based on the diagram below. Its overall structure follows the reference design, with changes to control signals and the logic for branches and jumps.
 
 ![CPU datapath](image-1.png)
+
+## Results
+
+The top-level testbench checks arithmetic, branches, jumps, loads, and stores. It also prints the example program’s console output.
+
+**Simulation:** 43/43 checks passed.
+
+ ![Hello World](image-2.png)
+
+ **Simulation:** Succesfully reading and storing 'Hello, World!'
