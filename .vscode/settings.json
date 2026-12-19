@@ -1,0 +1,11 @@
+{
+    "rtlviz.folderOptions": {
+        "/Users/davidtang/Desktop/HDL_projects/CPU/tb": {
+            "includeDirs": [],
+            "filelists": [],
+            "discoveredFiles": [
+                "/Users/davidtang/Desktop/HDL_projects/CPU/rtl/alu.sv"
+            ]
+        }
+    }
+}

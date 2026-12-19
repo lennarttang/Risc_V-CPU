@@ -1,0 +1,6 @@
+verilator --binary --timing --trace --assert \
+--top-module alu_tb \
+--Mdir obj_dir \
+rtl/alu.sv tb/alu_tb_tb.sv
+
+./obj_dir/Vregister_file_tb

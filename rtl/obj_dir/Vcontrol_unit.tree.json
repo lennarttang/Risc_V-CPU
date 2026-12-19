@@ -1,0 +1,303 @@
+{"type":"NETLIST","name":"$root","addr":"(B)","loc":"a,0:0,0:0","timeunit":"1ps","timeprecision":"1ps","typeTablep":"(C)","constPoolp":"(D)","dollarUnitPkgp":"UNLINKED","stdPackagep":"UNLINKED","evalp":"UNLINKED","evalNbap":"UNLINKED","dpiExportTriggerp":"UNLINKED","delaySchedulerp":"UNLINKED","nbaEventp":"UNLINKED","nbaEventTriggerp":"UNLINKED","topScopep":"UNLINKED",
+ "modulesp": [
+  {"type":"MODULE","name":"control_unit","addr":"(E)","loc":"d,1:8,1:20","origName":"control_unit","level":0,"modPublic":false,"inLibrary":false,"dead":false,"recursiveClone":false,"recursive":false,"timeunit":"1ps","inlinesp": [],
+   "stmtsp": [
+    {"type":"VAR","name":"opcode","addr":"(F)","loc":"d,2:23,2:29","dtypep":"(G)","origName":"opcode","isSc":false,"isPrimaryIO":false,"direction":"INPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"RegWrite","addr":"(H)","loc":"d,3:18,3:26","dtypep":"(I)","origName":"RegWrite","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"ImmSrc","addr":"(J)","loc":"d,4:24,4:30","dtypep":"(K)","origName":"ImmSrc","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"ALUSrc","addr":"(L)","loc":"d,5:18,5:24","dtypep":"(I)","origName":"ALUSrc","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"MemWrite","addr":"(M)","loc":"d,6:18,6:26","dtypep":"(I)","origName":"MemWrite","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"ResultSrc","addr":"(N)","loc":"d,7:18,7:27","dtypep":"(I)","origName":"ResultSrc","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"Branch","addr":"(O)","loc":"d,8:18,8:24","dtypep":"(I)","origName":"Branch","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"VAR","name":"ALUOp","addr":"(P)","loc":"d,9:24,9:29","dtypep":"(K)","origName":"ALUOp","isSc":false,"isPrimaryIO":false,"direction":"OUTPUT","isConst":false,"isPullup":false,"isPulldown":false,"isUsedClock":false,"isSigPublic":false,"isLatched":false,"isUsedLoopIdx":false,"noReset":false,"attrIsolateAssign":false,"attrFileDescr":false,"isDpiOpenArray":false,"isFuncReturn":false,"isFuncLocal":false,"attrClocker":"UNKNOWN","lifetime":"NONE","varType":"PORT","dtypeName":"logic","isSigUserRdPublic":false,"isSigUserRWPublic":false,"isGParam":false,"isParam":false,"attrScBv":false,"attrSFormat":false,"sensIfacep":"UNLINKED","childDTypep": [],"delayp": [],"valuep": [],"attrsp": []},
+    {"type":"ALWAYS","name":"","addr":"(Q)","loc":"d,12:1,12:12","keyword":"always_comb","isSuspendable":false,"needProcess":false,"sensesp": [],
+     "stmtsp": [
+      {"type":"BEGIN","name":"","addr":"(R)","loc":"d,12:13,12:18","generate":false,"genfor":false,"implied":false,"needProcess":false,"unnamed":true,"genforp": [],
+       "stmtsp": [
+        {"type":"ASSIGN","name":"","addr":"(S)","loc":"d,13:15,13:16","dtypep":"(I)",
+         "rhsp": [
+          {"type":"CONST","name":"1'h0","addr":"(T)","loc":"d,13:17,13:18","dtypep":"(I)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"RegWrite","addr":"(U)","loc":"d,13:5,13:13","dtypep":"(I)","access":"WR","varp":"(H)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"ASSIGN","name":"","addr":"(V)","loc":"d,14:15,14:16","dtypep":"(K)",
+         "rhsp": [
+          {"type":"CONST","name":"2'h0","addr":"(W)","loc":"d,14:17,14:22","dtypep":"(K)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"ImmSrc","addr":"(X)","loc":"d,14:5,14:11","dtypep":"(K)","access":"WR","varp":"(J)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"ASSIGN","name":"","addr":"(Y)","loc":"d,15:15,15:16","dtypep":"(I)",
+         "rhsp": [
+          {"type":"CONST","name":"1'h0","addr":"(Z)","loc":"d,15:17,15:18","dtypep":"(I)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"ALUSrc","addr":"(AB)","loc":"d,15:5,15:11","dtypep":"(I)","access":"WR","varp":"(L)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"ASSIGN","name":"","addr":"(BB)","loc":"d,16:15,16:16","dtypep":"(I)",
+         "rhsp": [
+          {"type":"CONST","name":"1'h0","addr":"(CB)","loc":"d,16:17,16:18","dtypep":"(I)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"MemWrite","addr":"(DB)","loc":"d,16:5,16:13","dtypep":"(I)","access":"WR","varp":"(M)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"ASSIGN","name":"","addr":"(EB)","loc":"d,17:15,17:16","dtypep":"(I)",
+         "rhsp": [
+          {"type":"CONST","name":"1'h0","addr":"(FB)","loc":"d,17:17,17:18","dtypep":"(I)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"ResultSrc","addr":"(GB)","loc":"d,17:5,17:14","dtypep":"(I)","access":"WR","varp":"(N)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"ASSIGN","name":"","addr":"(HB)","loc":"d,18:15,18:16","dtypep":"(I)",
+         "rhsp": [
+          {"type":"CONST","name":"1'h0","addr":"(IB)","loc":"d,18:17,18:18","dtypep":"(I)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"Branch","addr":"(JB)","loc":"d,18:5,18:11","dtypep":"(I)","access":"WR","varp":"(O)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"ASSIGN","name":"","addr":"(KB)","loc":"d,19:15,19:16","dtypep":"(K)",
+         "rhsp": [
+          {"type":"CONST","name":"2'h3","addr":"(LB)","loc":"d,19:17,19:22","dtypep":"(K)"}
+        ],
+         "lhsp": [
+          {"type":"VARREF","name":"ALUOp","addr":"(MB)","loc":"d,19:5,19:10","dtypep":"(K)","access":"WR","varp":"(P)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],"timingControlp": []},
+        {"type":"CASE","name":"","addr":"(NB)","loc":"d,21:5,21:9",
+         "exprp": [
+          {"type":"VARREF","name":"opcode","addr":"(OB)","loc":"d,21:11,21:17","dtypep":"(G)","access":"RD","varp":"(F)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+        ],
+         "itemsp": [
+          {"type":"CASEITEM","name":"","addr":"(PB)","loc":"d,22:19,22:20",
+           "condsp": [
+            {"type":"CONST","name":"7'h3","addr":"(QB)","loc":"d,22:9,22:19","dtypep":"(G)"}
+          ],
+           "stmtsp": [
+            {"type":"BEGIN","name":"","addr":"(RB)","loc":"d,22:21,22:26","generate":false,"genfor":false,"implied":false,"needProcess":false,"unnamed":true,"genforp": [],
+             "stmtsp": [
+              {"type":"ASSIGN","name":"","addr":"(SB)","loc":"d,23:23,23:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(TB)","loc":"d,23:25,23:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"RegWrite","addr":"(UB)","loc":"d,23:13,23:21","dtypep":"(I)","access":"WR","varp":"(H)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(VB)","loc":"d,24:23,24:24","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h0","addr":"(WB)","loc":"d,24:25,24:30","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ImmSrc","addr":"(XB)","loc":"d,24:13,24:19","dtypep":"(K)","access":"WR","varp":"(J)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(YB)","loc":"d,25:23,25:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(ZB)","loc":"d,25:25,25:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUSrc","addr":"(AC)","loc":"d,25:13,25:19","dtypep":"(I)","access":"WR","varp":"(L)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(BC)","loc":"d,26:23,26:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(CC)","loc":"d,26:25,26:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"MemWrite","addr":"(DC)","loc":"d,26:13,26:21","dtypep":"(I)","access":"WR","varp":"(M)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(EC)","loc":"d,27:23,27:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(FC)","loc":"d,27:25,27:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ResultSrc","addr":"(GC)","loc":"d,27:13,27:22","dtypep":"(I)","access":"WR","varp":"(N)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(HC)","loc":"d,28:23,28:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(IC)","loc":"d,28:25,28:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"Branch","addr":"(JC)","loc":"d,28:13,28:19","dtypep":"(I)","access":"WR","varp":"(O)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(KC)","loc":"d,29:23,29:24","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h0","addr":"(LC)","loc":"d,29:25,29:30","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUOp","addr":"(MC)","loc":"d,29:13,29:18","dtypep":"(K)","access":"WR","varp":"(P)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []}
+            ]}
+          ]},
+          {"type":"CASEITEM","name":"","addr":"(NC)","loc":"d,32:19,32:20",
+           "condsp": [
+            {"type":"CONST","name":"7'h23","addr":"(OC)","loc":"d,32:9,32:19","dtypep":"(G)"}
+          ],
+           "stmtsp": [
+            {"type":"BEGIN","name":"","addr":"(PC)","loc":"d,32:21,32:26","generate":false,"genfor":false,"implied":false,"needProcess":false,"unnamed":true,"genforp": [],
+             "stmtsp": [
+              {"type":"ASSIGN","name":"","addr":"(QC)","loc":"d,33:22,33:23","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(RC)","loc":"d,33:24,33:25","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"RegWrite","addr":"(SC)","loc":"d,33:13,33:21","dtypep":"(I)","access":"WR","varp":"(H)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(TC)","loc":"d,34:22,34:23","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h1","addr":"(UC)","loc":"d,34:24,34:29","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ImmSrc","addr":"(VC)","loc":"d,34:13,34:19","dtypep":"(K)","access":"WR","varp":"(J)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(WC)","loc":"d,35:22,35:23","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(XC)","loc":"d,35:24,35:25","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUSrc","addr":"(YC)","loc":"d,35:13,35:19","dtypep":"(I)","access":"WR","varp":"(L)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(ZC)","loc":"d,36:22,36:23","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(AD)","loc":"d,36:24,36:25","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"MemWrite","addr":"(BD)","loc":"d,36:13,36:21","dtypep":"(I)","access":"WR","varp":"(M)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(CD)","loc":"d,37:22,37:23","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(DD)","loc":"d,37:24,37:25","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"Branch","addr":"(ED)","loc":"d,37:13,37:19","dtypep":"(I)","access":"WR","varp":"(O)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(FD)","loc":"d,38:22,38:23","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h0","addr":"(GD)","loc":"d,38:24,38:29","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUOp","addr":"(HD)","loc":"d,38:13,38:18","dtypep":"(K)","access":"WR","varp":"(P)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []}
+            ]}
+          ]},
+          {"type":"CASEITEM","name":"","addr":"(ID)","loc":"d,41:19,41:20",
+           "condsp": [
+            {"type":"CONST","name":"7'h33","addr":"(JD)","loc":"d,41:9,41:19","dtypep":"(G)"}
+          ],
+           "stmtsp": [
+            {"type":"BEGIN","name":"","addr":"(KD)","loc":"d,41:21,41:26","generate":false,"genfor":false,"implied":false,"needProcess":false,"unnamed":true,"genforp": [],
+             "stmtsp": [
+              {"type":"ASSIGN","name":"","addr":"(LD)","loc":"d,42:23,42:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(MD)","loc":"d,42:25,42:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"RegWrite","addr":"(ND)","loc":"d,42:13,42:21","dtypep":"(I)","access":"WR","varp":"(H)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(OD)","loc":"d,43:23,43:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(PD)","loc":"d,43:25,43:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUSrc","addr":"(QD)","loc":"d,43:13,43:19","dtypep":"(I)","access":"WR","varp":"(L)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(RD)","loc":"d,44:23,44:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(SD)","loc":"d,44:25,44:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"MemWrite","addr":"(TD)","loc":"d,44:13,44:21","dtypep":"(I)","access":"WR","varp":"(M)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(UD)","loc":"d,45:23,45:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(VD)","loc":"d,45:25,45:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ResultSrc","addr":"(WD)","loc":"d,45:13,45:22","dtypep":"(I)","access":"WR","varp":"(N)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(XD)","loc":"d,46:23,46:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(YD)","loc":"d,46:25,46:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"Branch","addr":"(ZD)","loc":"d,46:13,46:19","dtypep":"(I)","access":"WR","varp":"(O)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(AE)","loc":"d,47:23,47:24","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h0","addr":"(BE)","loc":"d,47:25,47:30","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUOp","addr":"(CE)","loc":"d,47:13,47:18","dtypep":"(K)","access":"WR","varp":"(P)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []}
+            ]}
+          ]},
+          {"type":"CASEITEM","name":"","addr":"(DE)","loc":"d,49:19,49:20",
+           "condsp": [
+            {"type":"CONST","name":"7'h63","addr":"(EE)","loc":"d,49:9,49:19","dtypep":"(G)"}
+          ],
+           "stmtsp": [
+            {"type":"BEGIN","name":"","addr":"(FE)","loc":"d,49:21,49:26","generate":false,"genfor":false,"implied":false,"needProcess":false,"unnamed":true,"genforp": [],
+             "stmtsp": [
+              {"type":"ASSIGN","name":"","addr":"(GE)","loc":"d,50:23,50:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(HE)","loc":"d,50:25,50:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"RegWrite","addr":"(IE)","loc":"d,50:13,50:21","dtypep":"(I)","access":"WR","varp":"(H)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(JE)","loc":"d,51:23,51:24","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h2","addr":"(KE)","loc":"d,51:25,51:30","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ImmSrc","addr":"(LE)","loc":"d,51:13,51:19","dtypep":"(K)","access":"WR","varp":"(J)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(ME)","loc":"d,52:23,52:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(NE)","loc":"d,52:25,52:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUSrc","addr":"(OE)","loc":"d,52:13,52:19","dtypep":"(I)","access":"WR","varp":"(L)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(PE)","loc":"d,53:23,53:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h0","addr":"(QE)","loc":"d,53:25,53:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"MemWrite","addr":"(RE)","loc":"d,53:13,53:21","dtypep":"(I)","access":"WR","varp":"(M)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(SE)","loc":"d,54:23,54:24","dtypep":"(I)",
+               "rhsp": [
+                {"type":"CONST","name":"1'h1","addr":"(TE)","loc":"d,54:25,54:26","dtypep":"(I)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"Branch","addr":"(UE)","loc":"d,54:13,54:19","dtypep":"(I)","access":"WR","varp":"(O)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []},
+              {"type":"ASSIGN","name":"","addr":"(VE)","loc":"d,55:23,55:24","dtypep":"(K)",
+               "rhsp": [
+                {"type":"CONST","name":"2'h1","addr":"(WE)","loc":"d,55:25,55:30","dtypep":"(K)"}
+              ],
+               "lhsp": [
+                {"type":"VARREF","name":"ALUOp","addr":"(XE)","loc":"d,55:13,55:18","dtypep":"(K)","access":"WR","varp":"(P)","varScopep":"UNLINKED","classOrPackagep":"UNLINKED"}
+              ],"timingControlp": []}
+            ]}
+          ]},
+          {"type":"CASEITEM","name":"","addr":"(YE)","loc":"d,57:9,57:16","condsp": [],"stmtsp": []}
+        ],"notParallelp": []}
+      ]}
+    ]}
+  ],"activesp": []}
+],"filesp": [],
+ "miscsp": [
+  {"type":"TYPETABLE","name":"","addr":"(C)","loc":"a,0:0,0:0","constraintRefp":"UNLINKED","emptyQueuep":"UNLINKED","queueIndexp":"UNLINKED","streamp":"UNLINKED","voidp":"(ZE)",
+   "typesp": [
+    {"type":"VOIDDTYPE","name":"","addr":"(ZE)","loc":"c,51:21,51:30","dtypep":"(ZE)","generic":false},
+    {"type":"BASICDTYPE","name":"logic","addr":"(G)","loc":"d,2:11,2:16","dtypep":"(G)","keyword":"logic","range":"6:0","generic":true,"rangep": []},
+    {"type":"BASICDTYPE","name":"logic","addr":"(I)","loc":"d,3:12,3:17","dtypep":"(I)","keyword":"logic","generic":true,"rangep": []},
+    {"type":"BASICDTYPE","name":"logic","addr":"(K)","loc":"d,4:12,4:17","dtypep":"(K)","keyword":"logic","range":"1:0","generic":true,"rangep": []}
+  ]},
+  {"type":"CONSTPOOL","name":"","addr":"(D)","loc":"a,0:0,0:0",
+   "modulep": [
+    {"type":"MODULE","name":"@CONST-POOL@","addr":"(AF)","loc":"a,0:0,0:0","origName":"@CONST-POOL@","level":0,"modPublic":false,"inLibrary":false,"dead":false,"recursiveClone":false,"recursive":false,"timeunit":"NONE","inlinesp": [],
+     "stmtsp": [
+      {"type":"SCOPE","name":"@CONST-POOL@","addr":"(BF)","loc":"a,0:0,0:0","aboveScopep":"UNLINKED","aboveCellp":"UNLINKED","modp":"(AF)","varsp": [],"blocksp": [],"inlinesp": []}
+    ],"activesp": []}
+  ]}
+]}
