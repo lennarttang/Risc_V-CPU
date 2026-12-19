@@ -59,3 +59,9 @@ The top-level testbench checks arithmetic, branches, jumps, loads, and stores. I
  ![Hello World](image-2.png)
 
  **Simulation:** Succesfully reading and storing 'Hello, World!'
+
+## Work in Progress
+
+- Complete the remaining testbenches as exercise.
+- Prepare the CPU for FPGA and run programs on hardware.
+- Develop a pipelined version of the CPU and add hazard detection.
